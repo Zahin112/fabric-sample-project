@@ -1,0 +1,12 @@
+{
+  "name": "fabric-app",
+  "version": "1.0.0",
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.4.0",
+    "ethers": "^6.16.0",
+    "fabric-ca-client": "^2.2.20",
+    "fabric-network": "^2.2.20",
+    "merkletreejs": "^0.6.0"
+  }
+}

@@ -1,0 +1,23 @@
+// contracts/MerkleAnchor.sol
+pragma solidity ^0.8.0;
+
+contract MerkleAnchor {
+
+    struct RootRecord {
+        bytes32 root;
+        uint256 timestamp;
+    }
+
+    RootRecord[] public roots;
+
+    event RootStored(bytes32 root, uint256 timestamp);
+
+    function storeRoot(bytes32 _root) public {
+        roots.push(RootRecord(_root, block.timestamp));
+        emit RootStored(_root, block.timestamp);
+    }
+
+    function getRoot(uint index) public view returns (bytes32, uint256) {
+        return (roots[index].root, roots[index].timestamp);
+    }
+}
